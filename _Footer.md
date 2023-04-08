@@ -1,1 +1,1 @@
-Hope the above, helps you to make this setup in an easier way!
+Hope the above, helps you to make this setup in an easier way! Thanks Luis for Joining all this information together to help us understand this complicated concepts 
